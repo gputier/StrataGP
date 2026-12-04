@@ -1,3 +1,5 @@
+> **Dépôt archivé le 04/12/2026.** Ce fork n'est plus suivi : la .99 sert Strata amont publié ([Niko1221/Strata](https://github.com/Niko1221/Strata)). Les analyses du fork restent dans `docs/analyses/` et `docs/FORK.md`.
+
 <h1 align="center">Strata</h1>
 
 **English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Português](README.pt-BR.md)
